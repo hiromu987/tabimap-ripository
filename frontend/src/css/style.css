@@ -1,0 +1,96 @@
+/* ログイン画面のボタン配置 */
+.auth-card {
+  min-height: 180px;
+  justify-content: center;
+  gap: 14px;
+  padding: 26px 20px;
+}
+
+.auth-main-button {
+  width: 100%;
+  min-height: 48px;
+}
+
+.guest-login-button {
+  align-self: center;
+  margin-top: 2px;
+  padding: 8px 12px;
+}
+
+/* ログイン画面の下部余白 */
+.auth-footnote {
+  margin-top: 16px;
+}
+
+.notification-button {
+  position: relative;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  font-size: initial;
+}
+
+.notification-bell {
+  width: 22px;
+  height: 22px;
+  color: #526c8b;
+}
+
+.notification-button i {
+  top: 5px;
+  right: 6px;
+}
+
+.bottom-navigation {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.cover-picker {
+  background: linear-gradient(135deg, #a9d0f5, #7faee2);
+}
+
+.album-empty-photo {
+  min-height: 120px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #dcecff, #bfdafa);
+}
+
+.album-empty-photo {
+  min-height: 120px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #dcecff, #bfdafa);
+}
+
+.profile-avatar-picker {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 7px;
+  margin: 0 auto 12px;
+}
+
+.profile-avatar-picker input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+}
+
+.profile-avatar-picker > span {
+  color: #7f9fc5;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.profile-large-avatar {
+  display: block;
+  width: 92px;
+  height: 92px;
+  margin: 0;
+  border: 4px solid #f0f5fb;
+  border-radius: 50%;
+  object-fit: cover;
+}
